@@ -1,0 +1,5 @@
+# Shell scripts and the Maven wrapper must keep LF line endings to run on Linux servers.
+*.sh text eol=lf
+mvnw text eol=lf
+# Seed data loaded by Liquibase: keep the bytes as-is so the changeset checksum is the same on every OS.
+src/main/resources/db/data/*.csv -text
